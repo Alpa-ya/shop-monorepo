@@ -1,0 +1,26 @@
+{
+  "name": "shop-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "workspaces": ["packages/*", "services/*", "apps/*"],
+  "scripts": {
+    "dev": "concurrently -k -n catalog,cart,mfe-cat,mfe-chk,shell -c blue,cyan,green,yellow,magenta \"npm:dev:catalog\" \"npm:dev:cart\" \"npm:dev:mfe-catalog\" \"npm:dev:mfe-checkout\" \"npm:dev:shell\"",
+    "dev:catalog": "npm run dev -w @shop/catalog-service",
+    "dev:cart": "npm run dev -w @shop/cart-service",
+    "dev:mfe-catalog": "npm run dev -w @shop/mfe-catalog",
+    "dev:mfe-checkout": "npm run dev -w @shop/mfe-checkout",
+    "dev:shell": "npm run dev -w @shop/shell",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "seed:sunrise": "tsx scripts/import-sunrise.ts",
+    "format": "prettier --write \"{packages,services,apps,scripts}/**/*.{ts,tsx,json,css,html}\" \"*.md\""
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "concurrently": "^9.0.0",
+    "prettier": "^3.6.2",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

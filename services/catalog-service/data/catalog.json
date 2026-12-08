@@ -1,0 +1,147 @@
+{
+  "categories": [
+    {
+      "id": "women",
+      "slug": "women",
+      "name": "Women"
+    },
+    {
+      "id": "men",
+      "slug": "men",
+      "name": "Men"
+    },
+    {
+      "id": "accessories",
+      "slug": "accessories",
+      "name": "Accessories"
+    },
+    {
+      "id": "bags",
+      "slug": "bags",
+      "name": "Bags",
+      "parentId": "accessories"
+    }
+  ],
+  "products": [
+    {
+      "id": "p-001",
+      "sku": "SKU-001",
+      "slug": "linen-summer-dress",
+      "name": "Linen Summer Dress",
+      "description": "Light, breathable linen dress for warm days.",
+      "categoryIds": [
+        "women"
+      ],
+      "price": {
+        "amountCents": 8900,
+        "currency": "EUR"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "p-002",
+      "sku": "SKU-002",
+      "slug": "wool-blend-coat",
+      "name": "Wool Blend Coat",
+      "description": "Tailored coat in a warm wool blend.",
+      "categoryIds": [
+        "women"
+      ],
+      "price": {
+        "amountCents": 21900,
+        "currency": "EUR"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "p-003",
+      "sku": "SKU-003",
+      "slug": "classic-denim-jacket",
+      "name": "Classic Denim Jacket",
+      "description": "Everyday denim jacket with a relaxed fit.",
+      "categoryIds": [
+        "men"
+      ],
+      "price": {
+        "amountCents": 9900,
+        "currency": "EUR"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "p-004",
+      "sku": "SKU-004",
+      "slug": "cotton-crew-sweater",
+      "name": "Cotton Crew Sweater",
+      "description": "Soft cotton knit, great for layering.",
+      "categoryIds": [
+        "men"
+      ],
+      "price": {
+        "amountCents": 5900,
+        "currency": "EUR"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "p-005",
+      "sku": "SKU-005",
+      "slug": "leather-belt",
+      "name": "Leather Belt",
+      "description": "Full-grain leather belt with brushed buckle.",
+      "categoryIds": [
+        "accessories"
+      ],
+      "price": {
+        "amountCents": 3900,
+        "currency": "EUR"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "p-006",
+      "sku": "SKU-006",
+      "slug": "wool-scarf",
+      "name": "Wool Scarf",
+      "description": "Generous wool scarf in a classic check.",
+      "categoryIds": [
+        "accessories"
+      ],
+      "price": {
+        "amountCents": 4500,
+        "currency": "EUR"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "p-007",
+      "sku": "SKU-007",
+      "slug": "leather-tote-bag",
+      "name": "Leather Tote Bag",
+      "description": "Roomy tote with an inner zip pocket.",
+      "categoryIds": [
+        "bags"
+      ],
+      "price": {
+        "amountCents": 14900,
+        "currency": "EUR"
+      },
+      "imageUrl": ""
+    },
+    {
+      "id": "p-008",
+      "sku": "SKU-008",
+      "slug": "canvas-backpack",
+      "name": "Canvas Backpack",
+      "description": "Water-resistant canvas backpack, 20 L.",
+      "categoryIds": [
+        "bags"
+      ],
+      "price": {
+        "amountCents": 7900,
+        "currency": "EUR"
+      },
+      "imageUrl": ""
+    }
+  ]
+}
